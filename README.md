@@ -158,6 +158,36 @@ Evaluation includes:
 
 ---
 
+## 📊 Results
+
+### CNN
+
+![CNN Confusion Matrix](CNN/confusion_matrix.png)
+
+### EfficientNet
+
+![EfficientNet Confusion Matrix](CNN/confusion_matrix_efficientnet.png)
+
+## 🤖 Model Comparison
+
+| Model | Category |
+|--------|-----------|
+| Logistic Regression | Machine Learning |
+| Decision Tree | Machine Learning |
+| Random Forest | Machine Learning |
+| KNN | Machine Learning |
+| AdaBoost | Machine Learning |
+| Gradient Boosting | Machine Learning |
+| Gaussian Naive Bayes | Machine Learning |
+| Linear SVM | Machine Learning |
+| RBF SVM | Machine Learning |
+| XGBoost | Machine Learning |
+| CNN | Deep Learning |
+| EfficientNet | Deep Learning |
+| ResNet | Deep Learning |
+| CNN-LSTM | Hybrid Deep Learning |
+| Hybrid Ensemble | Ensemble |
+
 ## 👨‍💻 Author
 
 **Vaibhav Babbar**
