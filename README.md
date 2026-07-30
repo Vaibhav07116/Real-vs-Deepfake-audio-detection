@@ -1,5 +1,10 @@
 # 🎙️ Real vs Deepfake Audio Detection using Machine Learning & Deep Learning
-
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?logo=tensorflow)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
+![Librosa](https://img.shields.io/badge/Librosa-Audio-green)
+![XGBoost](https://img.shields.io/badge/XGBoost-ML-red)
+![License](https://img.shields.io/badge/License-MIT-green)
 ## 📌 Overview
 
 This project presents a comprehensive framework for detecting AI-generated (deepfake) speech using Machine Learning, Deep Learning, and Hybrid Ensemble models. It leverages the **ASVspoof 2019 Logical Access (LA)** benchmark dataset and compares the performance of multiple classification techniques for distinguishing genuine (bonafide) speech from spoofed audio.
