@@ -1,0 +1,11 @@
+librosa
+numpy
+pandas
+tqdm
+scikit-learn
+tensorflow
+keras
+matplotlib
+joblib
+xgboost
+soundfile
